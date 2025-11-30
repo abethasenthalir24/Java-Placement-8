@@ -1,6 +1,6 @@
-// Generic class Box that can store any type
+
 class Box<T> {
-    private final T item; // marked final to remove IDE hint
+    private final T item; 
 
     // Constructor
     public Box(T item) {
@@ -21,15 +21,15 @@ class Box<T> {
 public class GenericDemo {
     public static void main(String[] args) {
 
-        // Box for Integer
+        
         Box<Integer> intBox = new Box<>(100);
         intBox.display();
 
-        // Box for String
+        
         Box<String> strBox = new Box<>("Hello Generics");
         strBox.display();
 
-        // Box for Double
+        
         Box<Double> dblBox = new Box<>(99.99);
         dblBox.display();
     }
